@@ -1,0 +1,14 @@
+{
+  "target_success": 0.8,
+  "n_cells": 40,
+  "one_loc_t05": 0.125,
+  "one_loc_t10": 0.3,
+  "two_loc_t05": 0.25,
+  "two_loc_t10": 0.575,
+  "two_loc_t05_one_piece": 0.575,
+  "spread_t05": 0.375,
+  "spread_t10": 0.575,
+  "dp_check_max_err": 3.33e-16,
+  "mc_min_success": 0.7991,
+  "figure_backend": "stdlib"
+}
